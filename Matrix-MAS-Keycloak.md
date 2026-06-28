@@ -196,7 +196,7 @@ server {
 }
 ```
 
-### 🔑 Étape 2 : Installation de Keycloak (VM Keycloak)
+### 🔑 Étape 2 : Installation de Keycloak (VM auth)
 
 **2.1 Structure des dossiers**
 
@@ -332,7 +332,7 @@ sudo fail2ban-client status keycloak
 sudo iptables -L -n | grep keycloak
 ```
 
-### 🔐 Étape 3 : Installation de Matrix Authentication Service (VM MAS)
+### 🔐 Étape 3 : Installation de Matrix Authentication Service (VM auth)
 
 **3.1 Structure des dossiers**
 
