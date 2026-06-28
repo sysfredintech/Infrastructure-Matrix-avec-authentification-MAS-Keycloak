@@ -21,3 +21,5 @@ Au programme :
 ✅ Bonus : appels vocaux & vidéo avec LiveKit + lk-jwt-service
 
 Le tout pensé pour être modulaire, scalable et reproductible sur 2 VMs.
+
+📖 [La documentation](./Matrix-MAS-Keycloak.md)
